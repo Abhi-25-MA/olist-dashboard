@@ -3,7 +3,7 @@
 Interactive e-commerce analytics dashboard built on the Olist Brazilian
 E-Commerce dataset (~100k orders).
 
-**Live demo:** https://YOUR-APP-LINK.streamlit.app
+**Live demo:** https://YOUR-APP-LINK.streamlit.app](https://olist-dashboard-4vlrhw2hqianh9rjysvfsw.streamlit.app/
 
 ## Features
 - KPI cards: delivery time, approval time, revenue and orders with MoM change
@@ -14,10 +14,6 @@ E-Commerce dataset (~100k orders).
 
 ## Tech stack
 Python, Pandas, Plotly, Streamlit
-
-## Key insights
-- (Add 3 findings from your dashboard, for example the late-delivery rate
-  and which weekday gets the most orders)
 
 ## Run locally
 pip install -r requirements.txt
