@@ -3,7 +3,7 @@
 Interactive e-commerce analytics dashboard built on the Olist Brazilian
 E-Commerce dataset (~100k orders).
 
-**Live demo:** https://YOUR-APP-LINK.streamlit.app](https://olist-dashboard-4vlrhw2hqianh9rjysvfsw.streamlit.app/
+**Live demo:** https://olist-dashboard-4vlrhw2hqianh9rjysvfsw.streamlit.app
 
 ## Features
 - KPI cards: delivery time, approval time, revenue and orders with MoM change
